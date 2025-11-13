@@ -1,472 +1,463 @@
-
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Projeto Genoma Dinossauro</title>
+    <title>Projeto InGen - Laboratório de Genética de Dinossauros</title>
     <link rel="stylesheet" href="/css/stylesite.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
     <!-- Header -->
     <header class="header">
         <div class="container">
             <div class="header-content">
-                <div class="header-icon">
-                    <i class="fas fa-dna"></i>
-                </div>
+                <svg class="header-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                    <path d="M2 17l10 5 10-5M2 12l10 5 10-5"></path>
+                </svg>
                 <div>
-                    <h1>Projeto Genoma Dinossauro</h1>
-                    <p class="header-subtitle">Sistema de Monitoramento de Experimentos Genéticos</p>
+                    <h1 class="header-title">Projeto InGen</h1>
+                    <p class="header-subtitle">Laboratório de Genética de Dinossauros</p>
                 </div>
             </div>
         </div>
     </header>
 
-    <!-- Stats Overview -->
-    <div class="container">
-        <div class="stats-grid">
-            <div class="stat-card">
-                <div class="stat-header">
-                    <i class="fas fa-flask"></i>
-                    <p>Experimentos Ativos</p>
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            
+            <!-- DNA Section -->
+            <section class="section">
+                <div class="section-header">
+                    <svg class="section-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                        <path d="M2 17l10 5 10-5M2 12l10 5 10-5"></path>
+                    </svg>
+                    <h2 class="section-title">Amostras de DNA</h2>
                 </div>
-                <h2>2</h2>
-            </div>
-            <div class="stat-card">
-                <div class="stat-header">
-                    <i class="fas fa-dna stat-icon-dna"></i>
-                    <p>Amostras DNA</p>
+                
+                <div class="grid grid-3">
+                    <!-- DNA Card 1 -->
+                    <div class="card">
+                        <div class="card-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1576669801838-1b1c52121e6a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxkbmElMjBzZXF1ZW5jZSUyMGxhYm9yYXRvcnl8ZW58MXx8fHwxNzYzMDM4ODA2fDA&ixlib=rb-4.1.0&q=80&w=1080" alt="DNA Sample" class="card-image">
+                            <span class="badge badge-top-right">Velociraptor</span>
+                        </div>
+                        <div class="card-header">
+                            <h3 class="card-title">Amostra de DNA</h3>
+                        </div>
+                        <div class="card-content">
+                            <div class="info-block">
+                                <p class="info-label">Sequência Genética</p>
+                                <p class="sequence">ATCG-GCTA-TTAG-CGAT-AAGG</p>
+                            </div>
+                            <div class="info-block">
+                                <div class="progress-header">
+                                    <p class="info-label">Pureza do DNA</p>
+                                    <p class="purity-high">94.7%</p>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 94.7%"></div>
+                                </div>
+                            </div>
+                            <div class="info-block">
+                                <p class="info-label">Origem do Fóssil</p>
+                                <p class="info-text">Mina de Âmbar - República Dominicana</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- DNA Card 2 -->
+                    <div class="card">
+                        <div class="card-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1601182207230-1b165dea2212?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxkaW5vc2F1ciUyMGZvc3NpbHxlbnwxfHx8fDE3NjMwMzg4MDZ8MA&ixlib=rb-4.1.0&q=80&w=1080" alt="DNA Sample" class="card-image">
+                            <span class="badge badge-top-right">Tyrannosaurus Rex</span>
+                        </div>
+                        <div class="card-header">
+                            <h3 class="card-title">Amostra de DNA</h3>
+                        </div>
+                        <div class="card-content">
+                            <div class="info-block">
+                                <p class="info-label">Sequência Genética</p>
+                                <p class="sequence">GCTA-ATCG-GGCC-TAAT-CGGA</p>
+                            </div>
+                            <div class="info-block">
+                                <div class="progress-header">
+                                    <p class="info-label">Pureza do DNA</p>
+                                    <p class="purity-medium">87.3%</p>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 87.3%"></div>
+                                </div>
+                            </div>
+                            <div class="info-block">
+                                <p class="info-label">Origem do Fóssil</p>
+                                <p class="info-text">Formação Morrison - Montana, EUA</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- DNA Card 3 -->
+                    <div class="card">
+                        <div class="card-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1576669801838-1b1c52121e6a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxkbmElMjBzZXF1ZW5jZSUyMGxhYm9yYXRvcnl8ZW58MXx8fHwxNzYzMDM4ODA2fDA&ixlib=rb-4.1.0&q=80&w=1080" alt="DNA Sample" class="card-image">
+                            <span class="badge badge-top-right">Triceratops</span>
+                        </div>
+                        <div class="card-header">
+                            <h3 class="card-title">Amostra de DNA</h3>
+                        </div>
+                        <div class="card-content">
+                            <div class="info-block">
+                                <p class="info-label">Sequência Genética</p>
+                                <p class="sequence">TTAG-CGAT-ATCG-GCTA-AACC</p>
+                            </div>
+                            <div class="info-block">
+                                <div class="progress-header">
+                                    <p class="info-label">Pureza do DNA</p>
+                                    <p class="purity-high">91.2%</p>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 91.2%"></div>
+                                </div>
+                            </div>
+                            <div class="info-block">
+                                <p class="info-label">Origem do Fóssil</p>
+                                <p class="info-text">Ilha Sorna - Costa Rica</p>
+                            </div>
+                        </div>
+                    </div>
                 </div>
-                <h2>4</h2>
-            </div>
-            <div class="stat-card">
-                <p class="stat-label">Cientistas</p>
-                <h2>4</h2>
-            </div>
-            <div class="stat-card">
-                <p class="stat-label">Taxa de Sucesso</p>
-                <h2>84.5%</h2>
-            </div>
+            </section>
+
+            <!-- Experiments Section -->
+            <section class="section">
+                <div class="section-header">
+                    <svg class="section-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M10 2v7.31"></path>
+                        <path d="M14 9.3V1.99"></path>
+                        <path d="M8.5 2h7"></path>
+                        <path d="M14 9.3a6.5 6.5 0 1 1-4 0"></path>
+                        <path d="M5.58 16.5h12.85"></path>
+                    </svg>
+                    <h2 class="section-title">Experimentos Ativos</h2>
+                </div>
+                
+                <div class="grid grid-2">
+                    <!-- Experiment Card 1 -->
+                    <div class="card card-large">
+                        <div class="card-image-wrapper card-image-large">
+                            <img src="https://images.unsplash.com/photo-1608037222022-62649819f8aa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxsYWJvcmF0b3J5JTIwZXhwZXJpbWVudHxlbnwxfHx8fDE3NjMwMDEwMDN8MA&ixlib=rb-4.1.0&q=80&w=1080" alt="Projeto Raptor Alpha" class="card-image">
+                            <div class="image-overlay"></div>
+                            <span class="badge badge-top-right">Em Progresso</span>
+                        </div>
+                        <div class="card-header">
+                            <h3 class="card-title">
+                                <svg class="title-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M10 2v7.31"></path>
+                                    <path d="M14 9.3V1.99"></path>
+                                    <path d="M8.5 2h7"></path>
+                                    <path d="M14 9.3a6.5 6.5 0 1 1-4 0"></path>
+                                    <path d="M5.58 16.5h12.85"></path>
+                                </svg>
+                                Projeto Raptor Alpha
+                            </h3>
+                        </div>
+                        <div class="card-content">
+                            <div class="info-block">
+                                <p class="info-label">Descrição do Experimento</p>
+                                <p class="info-text">Desenvolvimento de espécime híbrido combinando DNA de Velociraptor com genes de répteis modernos para aumentar adaptabilidade e inteligência. Fase de incubação em andamento.</p>
+                            </div>
+                            <div class="date-info">
+                                <svg class="date-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                                    <line x1="16" y1="2" x2="16" y2="6"></line>
+                                    <line x1="8" y1="2" x2="8" y2="6"></line>
+                                    <line x1="3" y1="10" x2="21" y2="10"></line>
+                                </svg>
+                                <div>
+                                    <p class="info-label-small">Data de Início</p>
+                                    <p class="info-text-small">15 de agosto de 2024</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Experiment Card 2 -->
+                    <div class="card card-large">
+                        <div class="card-image-wrapper card-image-large">
+                            <img src="https://images.unsplash.com/photo-1608037222022-62649819f8aa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxsYWJvcmF0b3J5JTIwZXhwZXJpbWVudHxlbnwxfHx8fDE3NjMwMDEwMDN8MA&ixlib=rb-4.1.0&q=80&w=1080" alt="Projeto Rex Titan" class="card-image">
+                            <div class="image-overlay"></div>
+                            <span class="badge badge-top-right badge-secondary">Fase Final</span>
+                        </div>
+                        <div class="card-header">
+                            <h3 class="card-title">
+                                <svg class="title-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M10 2v7.31"></path>
+                                    <path d="M14 9.3V1.99"></path>
+                                    <path d="M8.5 2h7"></path>
+                                    <path d="M14 9.3a6.5 6.5 0 1 1-4 0"></path>
+                                    <path d="M5.58 16.5h12.85"></path>
+                                </svg>
+                                Projeto Rex Titan
+                            </h3>
+                        </div>
+                        <div class="card-content">
+                            <div class="info-block">
+                                <p class="info-label">Descrição do Experimento</p>
+                                <p class="info-text">Clonagem completa de Tyrannosaurus Rex utilizando amostra de DNA de alta pureza. Correção de lacunas genéticas completada. Aguardando autorização para eclosão.</p>
+                            </div>
+                            <div class="date-info">
+                                <svg class="date-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                                    <line x1="16" y1="2" x2="16" y2="6"></line>
+                                    <line x1="8" y1="2" x2="8" y2="6"></line>
+                                    <line x1="3" y1="10" x2="21" y2="10"></line>
+                                </svg>
+                                <div>
+                                    <p class="info-label-small">Data de Início</p>
+                                    <p class="info-text-small">22 de maio de 2024</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Dinosaurs Section -->
+            <section class="section">
+                <div class="section-header">
+                    <svg class="section-icon" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M21 2l-4 4-3-3-4 4-3-3-4 4v11l4-4 3 3 4-4 3 3 4-4V2z"/>
+                    </svg>
+                    <h2 class="section-title">Espécimes Ativos</h2>
+                </div>
+                
+                <div class="grid grid-3">
+                    <!-- Dinosaur Card 1 -->
+                    <div class="card">
+                        <div class="card-image-wrapper card-image-large">
+                            <img src="https://images.unsplash.com/photo-1645539346874-42b71fc5ffa6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx0eXJhbm5vc2F1cnVzJTIwcmV4fGVufDF8fHx8MTc2MzAzODgwN3ww&ixlib=rb-4.1.0&q=80&w=1080" alt="Rexy" class="card-image">
+                            <div class="image-overlay"></div>
+                            <span class="badge badge-top-right badge-danger">
+                                <svg class="badge-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path>
+                                    <line x1="12" y1="9" x2="12" y2="13"></line>
+                                    <line x1="12" y1="17" x2="12.01" y2="17"></line>
+                                </svg>
+                                Perigo
+                            </span>
+                        </div>
+                        <div class="card-header">
+                            <h3 class="card-title">Rexy</h3>
+                            <p class="card-subtitle">Tyrannosaurus Rex</p>
+                        </div>
+                        <div class="card-content">
+                            <div class="info-block">
+                                <p class="info-label">Idade</p>
+                                <p class="info-text">8 anos</p>
+                            </div>
+                            <div class="info-block">
+                                <div class="progress-header">
+                                    <p class="info-label">Nível de Agressividade</p>
+                                    <div class="aggression-info">
+                                        <span class="info-text-small">85%</span>
+                                        <span class="badge badge-small badge-danger-solid">Alto</span>
+                                    </div>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill progress-danger" style="width: 85%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Dinosaur Card 2 -->
+                    <div class="card">
+                        <div class="card-image-wrapper card-image-large">
+                            <img src="https://images.unsplash.com/photo-1601182207230-1b165dea2212?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxkaW5vc2F1ciUyMGZvc3NpbHxlbnwxfHx8fDE3NjMwMzg4MDZ8MA&ixlib=rb-4.1.0&q=80&w=1080" alt="Blue" class="card-image">
+                            <div class="image-overlay"></div>
+                            <span class="badge badge-top-right badge-danger">
+                                <svg class="badge-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path>
+                                    <line x1="12" y1="9" x2="12" y2="13"></line>
+                                    <line x1="12" y1="17" x2="12.01" y2="17"></line>
+                                </svg>
+                                Perigo
+                            </span>
+                        </div>
+                        <div class="card-header">
+                            <h3 class="card-title">Blue</h3>
+                            <p class="card-subtitle">Velociraptor</p>
+                        </div>
+                        <div class="card-content">
+                            <div class="info-block">
+                                <p class="info-label">Idade</p>
+                                <p class="info-text">4 anos</p>
+                            </div>
+                            <div class="info-block">
+                                <div class="progress-header">
+                                    <p class="info-label">Nível de Agressividade</p>
+                                    <div class="aggression-info">
+                                        <span class="info-text-small">72%</span>
+                                        <span class="badge badge-small badge-danger-solid">Alto</span>
+                                    </div>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill progress-danger" style="width: 72%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Dinosaur Card 3 -->
+                    <div class="card">
+                        <div class="card-image-wrapper card-image-large">
+                            <img src="https://images.unsplash.com/photo-1645539346874-42b71fc5ffa6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx0eXJhbm5vc2F1cnVzJTIwcmV4fGVufDF8fHx8MTc2MzAzODgwN3ww&ixlib=rb-4.1.0&q=80&w=1080" alt="Trixie" class="card-image">
+                            <div class="image-overlay"></div>
+                        </div>
+                        <div class="card-header">
+                            <h3 class="card-title">Trixie</h3>
+                            <p class="card-subtitle">Triceratops</p>
+                        </div>
+                        <div class="card-content">
+                            <div class="info-block">
+                                <p class="info-label">Idade</p>
+                                <p class="info-text">6 anos</p>
+                            </div>
+                            <div class="info-block">
+                                <div class="progress-header">
+                                    <p class="info-label">Nível de Agressividade</p>
+                                    <div class="aggression-info">
+                                        <span class="info-text-small">35%</span>
+                                        <span class="badge badge-small badge-success-solid">Baixo</span>
+                                    </div>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill progress-success" style="width: 35%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Scientists Section -->
+            <section class="section">
+                <div class="section-header">
+                    <svg class="section-icon" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M16 17v2H2v-2s0-4 7-4 7 4 7 4m-3.5-9.5A3.5 3.5 0 1 0 9 11a3.5 3.5 0 0 0 3.5-3.5m3.44 5.5A5.32 5.32 0 0 1 18 17v2h4v-2s0-3.63-6.06-4M15 4a3.39 3.39 0 0 0-1.93.59 5 5 0 0 1 0 5.82A3.39 3.39 0 0 0 15 11a3.5 3.5 0 0 0 0-7z"/>
+                    </svg>
+                    <h2 class="section-title">Equipe Científica</h2>
+                </div>
+                
+                <div class="grid grid-4">
+                    <!-- Scientist Card 1 -->
+                    <div class="card">
+                        <div class="scientist-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1707944745899-104a4b12d945?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxzY2llbnRpc3QlMjByZXNlYXJjaGVyJTIwbGFifGVufDF8fHx8MTc2MzAwMzQwNHww&ixlib=rb-4.1.0&q=80&w=1080" alt="Dr. Henry Wu" class="card-image">
+                            <div class="scientist-overlay"></div>
+                            <div class="scientist-info">
+                                <h3 class="scientist-name">Dr. Henry Wu</h3>
+                                <p class="scientist-specialty">Genética Molecular</p>
+                            </div>
+                        </div>
+                        <div class="card-content card-content-small">
+                            <div class="experience-info">
+                                <svg class="experience-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                                    <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                                </svg>
+                                <div>
+                                    <p class="info-label-small">Experiência</p>
+                                    <p class="info-text-small">15 anos</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Scientist Card 2 -->
+                    <div class="card">
+                        <div class="scientist-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1707944745899-104a4b12d945?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxzY2llbnRpc3QlMjByZXNlYXJjaGVyJTIwbGFifGVufDF8fHx8MTc2MzAwMzQwNHww&ixlib=rb-4.1.0&q=80&w=1080" alt="Dra. Ellie Sattler" class="card-image">
+                            <div class="scientist-overlay"></div>
+                            <div class="scientist-info">
+                                <h3 class="scientist-name">Dra. Ellie Sattler</h3>
+                                <p class="scientist-specialty">Paleobotânica</p>
+                            </div>
+                        </div>
+                        <div class="card-content card-content-small">
+                            <div class="experience-info">
+                                <svg class="experience-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                                    <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                                </svg>
+                                <div>
+                                    <p class="info-label-small">Experiência</p>
+                                    <p class="info-text-small">12 anos</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Scientist Card 3 -->
+                    <div class="card">
+                        <div class="scientist-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1707944745899-104a4b12d945?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxzY2llbnRpc3QlMjByZXNlYXJjaGVyJTIwbGFifGVufDF8fHx8MTc2MzAwMzQwNHww&ixlib=rb-4.1.0&q=80&w=1080" alt="Dr. Alan Grant" class="card-image">
+                            <div class="scientist-overlay"></div>
+                            <div class="scientist-info">
+                                <h3 class="scientist-name">Dr. Alan Grant</h3>
+                                <p class="scientist-specialty">Paleontologia</p>
+                            </div>
+                        </div>
+                        <div class="card-content card-content-small">
+                            <div class="experience-info">
+                                <svg class="experience-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                                    <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                                </svg>
+                                <div>
+                                    <p class="info-label-small">Experiência</p>
+                                    <p class="info-text-small">18 anos</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Scientist Card 4 -->
+                    <div class="card">
+                        <div class="scientist-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1707944745899-104a4b12d945?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxzY2llbnRpc3QlMjByZXNlYXJjaGVyJTIwbGFifGVufDF8fHx8MTc2MzAwMzQwNHww&ixlib=rb-4.1.0&q=80&w=1080" alt="Dr. Ian Malcolm" class="card-image">
+                            <div class="scientist-overlay"></div>
+                            <div class="scientist-info">
+                                <h3 class="scientist-name">Dr. Ian Malcolm</h3>
+                                <p class="scientist-specialty">Matemática do Caos</p>
+                            </div>
+                        </div>
+                        <div class="card-content card-content-small">
+                            <div class="experience-info">
+                                <svg class="experience-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                                    <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                                </svg>
+                                <div>
+                                    <p class="info-label-small">Experiência</p>
+                                    <p class="info-text-small">20 anos</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
         </div>
+    </main>
 
-        <!-- Dinosaur Cards -->
-        <div class="dinosaur-grid">
-            <!-- Card 1: T-Rex -->
-            <div class="dinosaur-card">
-                <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1605439437967-18f8c349d61e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxkaW5vc2F1ciUyMGZvc3NpbCUyMHNrZWxldG9ufGVufDF8fHx8MTc2MzAzMjk4Mnww&ixlib=rb-4.1.0&q=80&w=1080');">
-                    <div class="card-overlay"></div>
-                    <div class="card-header-info">
-                        <h2>Tyrannosaurus Rex</h2>
-                        <div class="species-info">
-                            <span>T. Rex</span>
-                            <span class="separator">•</span>
-                            <span>Cretáceo Superior</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="card-content">
-                    <div class="tabs">
-                        <div class="tabs-list">
-                            <button class="tab-trigger active" data-tab="scientist-1">
-                                <i class="fas fa-user"></i>
-                                Cientista
-                            </button>
-                            <button class="tab-trigger" data-tab="dna-1">
-                                <i class="fas fa-dna"></i>
-                                DNA
-                            </button>
-                            <button class="tab-trigger" data-tab="experiment-1">
-                                <i class="fas fa-flask"></i>
-                                Experimento
-                            </button>
-                        </div>
-                        
-                        <div class="tabs-content">
-                            <div id="scientist-1" class="tab-content active">
-                                <div class="info-group">
-                                    <p class="label">Nome</p>
-                                    <p class="value">Dr. Sarah Chen</p>
-                                </div>
-                                <div class="info-group">
-                                    <p class="label">Especialização</p>
-                                    <p class="value">Paleogenética</p>
-                                </div>
-                                <div class="info-group">
-                                    <p class="label">Experiência</p>
-                                    <p class="value">15 anos</p>
-                                </div>
-                            </div>
-                            
-                            <div id="dna-1" class="tab-content">
-                                <div class="info-group">
-                                    <div class="progress-header">
-                                        <p class="label">Pureza do DNA</p>
-                                        <p class="progress-value">87%</p>
-                                    </div>
-                                    <div class="progress-bar">
-                                        <div class="progress-fill" style="width: 87%"></div>
-                                    </div>
-                                </div>
-                                <div class="info-group">
-                                    <p class="label">Fonte</p>
-                                    <p class="value">Âmbar - Mosquito preservado</p>
-                                </div>
-                                <div class="info-group">
-                                    <i class="fas fa-calendar"></i>
-                                    <p class="label-inline">Extração: 15/03/2024</p>
-                                </div>
-                                <div class="info-group">
-                                    <p class="label">Sequências Mapeadas</p>
-                                    <p class="value">2.847</p>
-                                </div>
-                            </div>
-                            
-                            <div id="experiment-1" class="tab-content">
-                                <div class="info-group-row">
-                                    <p class="label">Código</p>
-                                    <span class="badge badge-outline">EXP-T001</span>
-                                </div>
-                                <div class="info-group-row">
-                                    <p class="label">Status</p>
-                                    <span class="badge badge-progress">Em Andamento</span>
-                                </div>
-                                <div class="info-group">
-                                    <div class="progress-header">
-                                        <p class="label">Progresso</p>
-                                        <p class="progress-value progress-blue">65%</p>
-                                    </div>
-                                    <div class="progress-bar">
-                                        <div class="progress-fill" style="width: 65%"></div>
-                                    </div>
-                                </div>
-                                <div class="info-group">
-                                    <p class="label">Objetivo</p>
-                                    <p class="value">Reconstrução genética completa</p>
-                                </div>
-                                <div class="info-group risk-info">
-                                    <i class="fas fa-exclamation-triangle risk-medium"></i>
-                                    <p class="label">Risco:</p>
-                                    <p class="risk-medium">Médio</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Card 2: Velociraptor -->
-            <div class="dinosaur-card">
-                <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1707944746058-4da338d0f827?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxzY2llbnRpc3QlMjBsYWJvcmF0b3J5fGVufDF8fHx8MTc2MzAzMjk4Mnww&ixlib=rb-4.1.0&q=80&w=1080');">
-                    <div class="card-overlay"></div>
-                    <div class="card-header-info">
-                        <h2>Velociraptor</h2>
-                        <div class="species-info">
-                            <span>V. mongoliensis</span>
-                            <span class="separator">•</span>
-                            <span>Cretáceo Superior</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="card-content">
-                    <div class="tabs">
-                        <div class="tabs-list">
-                            <button class="tab-trigger active" data-tab="scientist-2">
-                                <i class="fas fa-user"></i>
-                                Cientista
-                            </button>
-                            <button class="tab-trigger" data-tab="dna-2">
-                                <i class="fas fa-dna"></i>
-                                DNA
-                            </button>
-                            <button class="tab-trigger" data-tab="experiment-2">
-                                <i class="fas fa-flask"></i>
-                                Experimento
-                            </button>
-                        </div>
-                        
-                        <div class="tabs-content">
-                            <div id="scientist-2" class="tab-content active">
-                                <div class="info-group">
-                                    <p class="label">Nome</p>
-                                    <p class="value">Dr. Marcus Williams</p>
-                                </div>
-                                <div class="info-group">
-                                    <p class="label">Especialização</p>
-                                    <p class="value">Engenharia Genética</p>
-                                </div>
-                                <div class="info-group">
-                                    <p class="label">Experiência</p>
-                                    <p class="value">12 anos</p>
-                                </div>
-                            </div>
-                            
-                            <div id="dna-2" class="tab-content">
-                                <div class="info-group">
-                                    <div class="progress-header">
-                                        <p class="label">Pureza do DNA</p>
-                                        <p class="progress-value">92%</p>
-                                    </div>
-                                    <div class="progress-bar">
-                                        <div class="progress-fill" style="width: 92%"></div>
-                                    </div>
-                                </div>
-                                <div class="info-group">
-                                    <p class="label">Fonte</p>
-                                    <p class="value">Fóssil - Fragmento ósseo</p>
-                                </div>
-                                <div class="info-group">
-                                    <i class="fas fa-calendar"></i>
-                                    <p class="label-inline">Extração: 22/05/2024</p>
-                                </div>
-                                <div class="info-group">
-                                    <p class="label">Sequências Mapeadas</p>
-                                    <p class="value">3.156</p>
-                                </div>
-                            </div>
-                            
-                            <div id="experiment-2" class="tab-content">
-                                <div class="info-group-row">
-                                    <p class="label">Código</p>
-                                    <span class="badge badge-outline">EXP-V002</span>
-                                </div>
-                                <div class="info-group-row">
-                                    <p class="label">Status</p>
-                                    <span class="badge badge-success">Concluído</span>
-                                </div>
-                                <div class="info-group">
-                                    <div class="progress-header">
-                                        <p class="label">Progresso</p>
-                                        <p class="progress-value progress-blue">100%</p>
-                                    </div>
-                                    <div class="progress-bar">
-                                        <div class="progress-fill" style="width: 100%"></div>
-                                    </div>
-                                </div>
-                                <div class="info-group">
-                                    <p class="label">Objetivo</p>
-                                    <p class="value">Mapeamento comportamental via DNA</p>
-                                </div>
-                                <div class="info-group risk-info">
-                                    <i class="fas fa-exclamation-triangle risk-high"></i>
-                                    <p class="label">Risco:</p>
-                                    <p class="risk-high">Alto</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Card 3: Triceratops -->
-            <div class="dinosaur-card">
-                <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1705256811175-b1e3398d50e4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxETkElMjBoZWxpeCUyMGdlbmV0aWNzfGVufDF8fHx8MTc2MzAzMjk4M3ww&ixlib=rb-4.1.0&q=80&w=1080');">
-                    <div class="card-overlay"></div>
-                    <div class="card-header-info">
-                        <h2>Triceratops</h2>
-                        <div class="species-info">
-                            <span>T. horridus</span>
-                            <span class="separator">•</span>
-                            <span>Cretáceo Superior</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="card-content">
-                    <div class="tabs">
-                        <div class="tabs-list">
-                            <button class="tab-trigger active" data-tab="scientist-3">
-                                <i class="fas fa-user"></i>
-                                Cientista
-                            </button>
-                            <button class="tab-trigger" data-tab="dna-3">
-                                <i class="fas fa-dna"></i>
-                                DNA
-                            </button>
-                            <button class="tab-trigger" data-tab="experiment-3">
-                                <i class="fas fa-flask"></i>
-                                Experimento
-                            </button>
-                        </div>
-                        
-                        <div class="tabs-content">
-                            <div id="scientist-3" class="tab-content active">
-                                <div class="info-group">
-                                    <p class="label">Nome</p>
-                                    <p class="value">Dra. Elena Rodriguez</p>
-                                </div>
-                                <div class="info-group">
-                                    <p class="label">Especialização</p>
-                                    <p class="value">Biologia Molecular</p>
-                                </div>
-                                <div class="info-group">
-                                    <p class="label">Experiência</p>
-                                    <p class="value">18 anos</p>
-                                </div>
-                            </div>
-                            
-                            <div id="dna-3" class="tab-content">
-                                <div class="info-group">
-                                    <div class="progress-header">
-                                        <p class="label">Pureza do DNA</p>
-                                        <p class="progress-value">78%</p>
-                                    </div>
-                                    <div class="progress-bar">
-                                        <div class="progress-fill" style="width: 78%"></div>
-                                    </div>
-                                </div>
-                                <div class="info-group">
-                                    <p class="label">Fonte</p>
-                                    <p class="value">Âmbar - Tecido preservado</p>
-                                </div>
-                                <div class="info-group">
-                                    <i class="fas fa-calendar"></i>
-                                    <p class="label-inline">Extração: 10/02/2024</p>
-                                </div>
-                                <div class="info-group">
-                                    <p class="label">Sequências Mapeadas</p>
-                                    <p class="value">2.134</p>
-                                </div>
-                            </div>
-                            
-                            <div id="experiment-3" class="tab-content">
-                                <div class="info-group-row">
-                                    <p class="label">Código</p>
-                                    <span class="badge badge-outline">EXP-T003</span>
-                                </div>
-                                <div class="info-group-row">
-                                    <p class="label">Status</p>
-                                    <span class="badge badge-paused">Pausado</span>
-                                </div>
-                                <div class="info-group">
-                                    <div class="progress-header">
-                                        <p class="label">Progresso</p>
-                                        <p class="progress-value progress-blue">42%</p>
-                                    </div>
-                                    <div class="progress-bar">
-                                        <div class="progress-fill" style="width: 42%"></div>
-                                    </div>
-                                </div>
-                                <div class="info-group">
-                                    <p class="label">Objetivo</p>
-                                    <p class="value">Análise de dieta e metabolismo</p>
-                                </div>
-                                <div class="info-group risk-info">
-                                    <i class="fas fa-exclamation-triangle risk-low"></i>
-                                    <p class="label">Risco:</p>
-                                    <p class="risk-low">Baixo</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Card 4: Brachiosaurus -->
-            <div class="dinosaur-card">
-                <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1605439437967-18f8c349d61e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxkaW5vc2F1ciUyMGZvc3NpbCUyMHNrZWxldG9ufGVufDF8fHx8MTc2MzAzMjk4Mnww&ixlib=rb-4.1.0&q=80&w=1080');">
-                    <div class="card-overlay"></div>
-                    <div class="card-header-info">
-                        <h2>Brachiosaurus</h2>
-                        <div class="species-info">
-                            <span>B. altithorax</span>
-                            <span class="separator">•</span>
-                            <span>Jurássico Superior</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="card-content">
-                    <div class="tabs">
-                        <div class="tabs-list">
-                            <button class="tab-trigger active" data-tab="scientist-4">
-                                <i class="fas fa-user"></i>
-                                Cientista
-                            </button>
-                            <button class="tab-trigger" data-tab="dna-4">
-                                <i class="fas fa-dna"></i>
-                                DNA
-                            </button>
-                            <button class="tab-trigger" data-tab="experiment-4">
-                                <i class="fas fa-flask"></i>
-                                Experimento
-                            </button>
-                        </div>
-                        
-                        <div class="tabs-content">
-                            <div id="scientist-4" class="tab-content active">
-                                <div class="info-group">
-                                    <p class="label">Nome</p>
-                                    <p class="value">Dr. James Parker</p>
-                                </div>
-                                <div class="info-group">
-                                    <p class="label">Especialização</p>
-                                    <p class="value">Paleontologia Molecular</p>
-                                </div>
-                                <div class="info-group">
-                                    <p class="label">Experiência</p>
-                                    <p class="value">20 anos</p>
-                                </div>
-                            </div>
-                            
-                            <div id="dna-4" class="tab-content">
-                                <div class="info-group">
-                                    <div class="progress-header">
-                                        <p class="label">Pureza do DNA</p>
-                                        <p class="progress-value">81%</p>
-                                    </div>
-                                    <div class="progress-bar">
-                                        <div class="progress-fill" style="width: 81%"></div>
-                                    </div>
-                                </div>
-                                <div class="info-group">
-                                    <p class="label">Fonte</p>
-                                    <p class="value">Fóssil - Dente mineralizado</p>
-                                </div>
-                                <div class="info-group">
-                                    <i class="fas fa-calendar"></i>
-                                    <p class="label-inline">Extração: 08/01/2024</p>
-                                </div>
-                                <div class="info-group">
-                                    <p class="label">Sequências Mapeadas</p>
-                                    <p class="value">1.987</p>
-                                </div>
-                            </div>
-                            
-                            <div id="experiment-4" class="tab-content">
-                                <div class="info-group-row">
-                                    <p class="label">Código</p>
-                                    <span class="badge badge-outline">EXP-B004</span>
-                                </div>
-                                <div class="info-group-row">
-                                    <p class="label">Status</p>
-                                    <span class="badge badge-progress">Em Andamento</span>
-                                </div>
-                                <div class="info-group">
-                                    <div class="progress-header">
-                                        <p class="label">Progresso</p>
-                                        <p class="progress-value progress-blue">55%</p>
-                                    </div>
-                                    <div class="progress-bar">
-                                        <div class="progress-fill" style="width: 55%"></div>
-                                    </div>
-                                </div>
-                                <div class="info-group">
-                                    <p class="label">Objetivo</p>
-                                    <p class="value">Estudo de crescimento e longevidade</p>
-                                </div>
-                                <div class="info-group risk-info">
-                                    <i class="fas fa-exclamation-triangle risk-medium"></i>
-                                    <p class="label">Risco:</p>
-                                    <p class="risk-medium">Médio</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p class="footer-text">InGen Laboratories © 2025 - Projeto Confidencial - Nível de Segurança: Máximo</p>
         </div>
-    </div>
-
-    <script src="/js/script.js"></script>
+    </footer>
 </body>
 </html>
